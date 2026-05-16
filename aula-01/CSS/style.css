@@ -1,0 +1,108 @@
+/* Aula 01 - CSS
+Metodologia: MOBILE-FIRST
+- Estilos base são otimizados para CELULARES (Viewport pequenos)
+- Telas maiores recebem ajuda via Media Queries
+- Garante boas experiencias em qualquer dispositivo
+
+Estrutura do CSS:
+Estilos Globais (body, fontes)
+Estilos de Header (cabeçalho)
+Estilos de Main (Conteúdo Principal)
+Estilos de elementos (img, p, buttons)
+Media queries para desktop (ao final)
+*/
+
+/* Estilos Globais (Base Mobile) */
+
+/* Pega toda a página, retira o css padão do navegador */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif; /* */
+  background-color: #f4f4f4;
+  color: #0c0c0c;
+  margin: 0; /* Espaçamento Externo do elemento */
+  padding: 0; /* Espaçamento Interno do elemento */
+  text-align: center;
+}
+
+header {
+  background-color: #4a11c4;
+  color: #f8e0ff;
+  padding: 30px 15px;
+}
+
+h1 {
+  font-size: 1.8rem; /* Tamanho da fonte (1.8rem = 28.8px)*/
+  font-weight: 700; /* Peso da fonte */
+}
+
+main {
+  padding: 30px 15px;
+}
+
+img {
+  width: 100%; /* Imagem ocupar 100% do espaço */
+  max-width: 300%; /* Tamanho maximo da nossa imagem */
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 4px 4px 13px rgba(0, 0, 0, 0.459);
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+   /* espaçamento entre linhas */
+}
+
+.buttom {
+  display: block; /* Faz o link ocupar toda a largura disponivel */
+  background-color: #e07f00;
+  color: #fbf0ff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+footer {
+    background-color: #190e31;
+    color: #eee6ff;
+    padding: 15px 0px;
+    width: 100%;
+    position: fixed; /* posiciona o elemento fixado*/
+    bottom: 0;
+}
+
+
+
+
+/* Media Query: Telas Maiores (Desktop)*/
+
+@media (min-width: 768px) {
+h1 {
+        font-size: 2.5rem;
+        margin: auto;
+        
+    }
+
+    p {
+        font-size: 1.2rem;
+        max-width: 600px;
+        margin: 0px auto 30px;
+    }
+
+    .buttom {
+        display: inline-block;
+        padding: 15px 40px;
+    }
+
+    footer {
+        position: fixed; /* posiciona o elemento fixado*/
+        bottom: 0;
+    }
+}
