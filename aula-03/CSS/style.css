@@ -10,11 +10,11 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: skyblue;
     padding: 15px;
-    color: rgb(53, 13, 0);
+    color: rgb(65, 16, 0);
 }
 
 .recipe-container {
-    background-color: #c1e8ff;
+    background-color: #dbf2ff;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.137);
@@ -23,7 +23,12 @@ body {
 h1 {
     text-align: center;
     color: rgb(0, 52, 112);
-    font-size: 1.5rem;
+    font-size: 1.7rem;
+}
+
+h2 {
+    margin: 20px 0 15px 0;
+    text-align: center;
 }
 
 .flex-list {
@@ -41,5 +46,46 @@ h1 {
 }
 
 .info {
-    overflow-x: auto;
+    overflow-x: auto; /* Se o conteúdo da tabela for maior que o contêiner, exibirá uma barra de rolagem horizontal */
+}
+
+table {
+    width: 100%;
+    min-width: 300px;
+    border-collapse: collapse; /* remove espaçamento entre bordas das células */
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid rgba(65, 16, 0, 0.267);
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .recipe-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .flex-list {
+        flex-direction: row; /* deixando os itens lado a lado */
+        justify-content: center; /* centralizando os itens */
+    }
+
+    .flex-list li {
+        padding: 10px 20px;
+        border-radius: 30px;
+    }
+
+    th, td {
+        padding: 15px;
+        font-size: 1rem;
+    }
 }
